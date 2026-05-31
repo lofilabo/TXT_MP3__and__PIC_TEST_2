@@ -1,0 +1,31 @@
+SHORT VER:
+1.
+python3 textvox.py
+
+2.
+cd output
+
+3.
+mp3wrap output.mp3 *.mp3
+
+
+STOP:
+Ctrl-Z
+
+INSTALL:
+pip install gTTS
+sudo apt-get install mp3wrap
+
+
+
+INSTALLING PYTHON SPEECH
+
+1.
+python3 textvox.py
+
+2.
+cd output
+
+#sudo apt-get install mp3wrap
+mp3wrap z_3_out.mp3 *.mp3
+
